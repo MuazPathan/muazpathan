@@ -1,0 +1,115 @@
+{
+  "username": "muazpathan",
+  "name": "Muaz Pathan",
+  "role": "DevOps & Cloud Engineer building resilient infrastructure and full-stack web tools",
+  "location": "Margao, Goa, India",
+  "photo": "profile/avatar.jpeg",
+  "about": [
+    {
+      "date": "2026-12",
+      "message": "shipping KubeSync-GitOps, COMPASS, and cloud FinOps tools with Docker and Terraform"
+    },
+    {
+      "date": "2026-06",
+      "message": "preparing for AWS SAA-C03 & SAP-C02 while leading campus cloud and Gemini sessions"
+    },
+    {
+      "date": "2025-11",
+      "message": "shipped EcoTrace (1st prize Govt of Goa Seva Sankalp Abhiyan) and custom offline POS apps"
+    },
+    {
+      "date": "2024-07",
+      "message": "started BCA at Damodar College and building software & retail operations workflows"
+    }
+  ],
+  "stack": [
+    "AWS",
+    "Azure",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Jenkins",
+    "GitHub Actions",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "MySQL",
+    "Redis",
+    "Python",
+    "Go",
+    "Bash"
+  ],
+  "projects": [
+    {
+      "name": "KubeSync-GitOps",
+      "url": "https://github.com/muazpathan/KubeSync-GitOps",
+      "description": "GitOps Kubernetes synchronization tooling for repeatable cluster state management.",
+      "language": "Go",
+      "tags": ["kubernetes", "gitops", "devops"]
+    },
+    {
+      "name": "COMPASS",
+      "url": "https://github.com/muazpathan/COMPASS",
+      "description": "Collaborative academic reflection, support, and Q&A platform for Shree Damodar College.",
+      "language": "JavaScript",
+      "tags": ["react", "nodejs", "mysql"]
+    },
+    {
+      "name": "GCP-FinOps-Auditor",
+      "url": "https://github.com/muazpathan/GCP-FinOps-Auditor",
+      "description": "Cloud cost governance and resource auditing utility focused on optimizing GCP spend.",
+      "language": "Python",
+      "tags": ["finops", "gcp", "cloud"]
+    },
+    {
+      "name": "EcoTrace",
+      "url": "https://github.com/muazpathan/EcoTrace",
+      "description": "AI-driven e-waste and dry-waste management platform built for Seva Sankalp Abhiyan.",
+      "language": "JavaScript",
+      "tags": ["ai", "sustainability", "web"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@muazz_pathann",
+      "url": "https://www.instagram.com/muazz_pathann/",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@muazpathan",
+      "url": "https://github.com/muazpathan",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "muaz-pathan",
+      "url": "https://www.linkedin.com/in/muaz-pathan/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "muazpathan0416@gmail.com",
+      "url": "mailto:muazpathan0416@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
